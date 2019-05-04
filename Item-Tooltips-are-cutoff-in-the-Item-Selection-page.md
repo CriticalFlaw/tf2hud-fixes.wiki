@@ -1,6 +1,5 @@
-* **Code Change**: https://github.com/CriticalFlaw/TF2-HUD-Fix/pull/1/commits/083dc2435b78fd8bf6bf29689e217d4130f21ed0
 * **Issue**: The item tooltips in the Item Selection page get cutoff by the footer
-* **Fix**: In `resource/ui/itemselectionpanel.res` reduce the allotted height of the item selection panel to not extend into the footer
+* **Fix**: In `resource/ui/itemselectionpanel.res` reduce the allotted height of the item selection panel to not extend into the footer. [Code Change](https://github.com/CriticalFlaw/TF2-HUD-Fix/pull/1/commits/083dc2435b78fd8bf6bf29689e217d4130f21ed0)
 
 ### BEFORE:
 ![BEFORE](https://user-images.githubusercontent.com/2764675/56782746-4ebc4b00-679d-11e9-99fd-547ee60548cd.png)
